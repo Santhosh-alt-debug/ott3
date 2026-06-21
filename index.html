@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stackly – Stream Everything</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- SPLASH -->
+<div id="splash" class="splash">
+  <div class="splash-glow"></div>
+ <div class="splash-logo">
+    <img src="ott-logo.webp" alt="Logo" class="splash-logo-img">
+</div>
+  <p class="splash-ott">OTT Services</p>
+  <div class="splash-bar"><div class="splash-progress"></div></div>
+  <p class="splash-msg">Initializing Stackly<span class="dots">...</span></p>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="header-inner">
+<a class="logo" href="index.html">
+  <img src="ott-logo.webp" alt="Stackly Logo" class="logo-img">
+</a>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#" class="nav-link active" data-section="home"    onclick="showSection('home',this)">Home</a>
+      <a href="#" class="nav-link"        data-section="movies"  onclick="showSection('movies',this)">Movies</a>
+      <a href="#" class="nav-link"        data-section="series"  onclick="showSection('series',this)">Series</a>
+      <a href="#" class="nav-link"        data-section="live"    onclick="showSection('live',this)">Live TV</a>
+      <a href="#" class="nav-link"        data-section="pricing" onclick="showSection('pricing',this)">Pricing</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" class="btn-login"  onclick="showPage('login',event)">Log In</a>
+      <a href="#" class="btn-signup" onclick="showPage('signup',event)">Sign Up</a>
+    </div>
+  </div>
+</header>
+
+<div id="app">
+
+<!-- ══════ HOME PAGE ══════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero" id="section-home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1920&q=85&fm=webp" alt="Cinema" class="hero-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge"><span class="badge-dot"></span> Now Streaming</div>
+      <h1 class="hero-title">Unlimited<br><span class="gradient-text">Entertainment</span><br>Awaits You</h1>
+      <p class="hero-desc">Stream thousands of movies, web series, and live channels in stunning 4K quality — anytime, anywhere, on any device.</p>
+      <div class="hero-btns">
+        <button class="btn-primary glow-btn" onclick="show404()">&#9658; Start Watching Free</button>
+        <button class="btn-outline" onclick="show404()">&#8505; More Info</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>10K+</strong><span>Titles</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><strong>4K</strong><span>Ultra HD</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><strong>50+</strong><span>Live Channels</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><strong>5M+</strong><span>Subscribers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>&#127916; New Releases Every Week</span><span>&#128250; Exclusive Originals</span>
+      <span>&#128308; Live Sports Coverage</span><span>&#127757; Content in 20+ Languages</span>
+      <span>&#128229; Download &amp; Watch Offline</span><span>&#127925; Music &amp; Concerts</span>
+      <span>&#128106; Family-Friendly Content</span><span>&#127918; Gaming Shows</span>
+      <span>&#127916; New Releases Every Week</span><span>&#128250; Exclusive Originals</span>
+      <span>&#128308; Live Sports Coverage</span><span>&#127757; Content in 20+ Languages</span>
+      <span>&#128229; Download &amp; Watch Offline</span><span>&#127925; Music &amp; Concerts</span>
+      <span>&#128106; Family-Friendly Content</span><span>&#127918; Gaming Shows</span>
+    </div>
+  </div>
+
+  <!-- ── MOVIES ── -->
+  <section class="content-section" id="section-movies">
+    <div class="section-header">
+      <div class="sh-left">
+        <div class="sh-bar"></div>
+        <div>
+          <h2>Trending Movies</h2>
+          <span class="sh-sub">— this week</span>
+        </div>
+      </div>
+      <a href="#" class="see-all" onclick="show404()">See All &rarr;</a>
+    </div>
+
+    <div class="cards-row">
+      <!-- Row 1 -->
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=80&fm=webp" alt="Night Runner"><div class="card-badge">HD</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Night Runner</strong><span class="card-genre">ACTION &middot; THRILLER</span><div class="card-meta"><span class="card-star">&#9733; 8.4</span><span class="card-lang">Hindi</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=600&q=80&fm=webp" alt="Jawan"><div class="card-badge">HD</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Jawan</strong><span class="card-genre">ACTION &middot; THRILLER</span><div class="card-meta"><span class="card-star">&#9733; 8.1</span><span class="card-lang">Hindi</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1612538498456-e861df91d4d0?w=600&q=80&fm=webp" alt="Dunki"><div class="card-badge">HD</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Dunki</strong><span class="card-genre">DRAMA &middot; COMEDY</span><div class="card-meta"><span class="card-star">&#9733; 7.9</span><span class="card-lang">Hindi</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&q=80&fm=webp" alt="Pathaan"><div class="card-badge card-badge-4k">4K</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Pathaan</strong><span class="card-genre">ACTION &middot; SPY</span><div class="card-meta"><span class="card-star">&#9733; 8.0</span><span class="card-lang">Hindi</span></div></div>
+      </div>
+      <!-- Row 2 -->
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=600&q=80&fm=webp" alt="Rocky Aur Rani"><div class="card-badge">HD</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Rocky Aur Rani</strong><span class="card-genre">ROMANCE &middot; DRAMA</span><div class="card-meta"><span class="card-star">&#9733; 7.8</span><span class="card-lang">Hindi</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=600&q=80&fm=webp" alt="Stree 2"><div class="card-badge">HD</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Stree 2</strong><span class="card-genre">HORROR &middot; COMEDY</span><div class="card-meta"><span class="card-star">&#9733; 8.8</span><span class="card-lang">Hindi</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=600&q=80&fm=webp" alt="12th Fail"><div class="card-badge">HD</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">12th Fail</strong><span class="card-genre">DRAMA &middot; BIOPIC</span><div class="card-meta"><span class="card-star">&#9733; 9.1</span><span class="card-lang">Hindi</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&q=80&fm=webp" alt="Fighter"><div class="card-badge card-badge-4k">4K</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Fighter</strong><span class="card-genre">ACTION &middot; WAR</span><div class="card-meta"><span class="card-star">&#9733; 7.7</span><span class="card-lang">Hindi</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GENRE STRIP -->
+  <div class="genre-strip">
+    <div class="genre-inner">
+      <button class="genre-pill active" onclick="show404()">All</button>
+      <button class="genre-pill" onclick="show404()">&#127917; Drama</button>
+      <button class="genre-pill" onclick="show404()">&#128165; Action</button>
+      <button class="genre-pill" onclick="show404()">&#128514; Comedy</button>
+      <button class="genre-pill" onclick="show404()">&#128640; Sci-Fi</button>
+      <button class="genre-pill" onclick="show404()">&#128298; Thriller</button>
+      <button class="genre-pill" onclick="show404()">&#128123; Horror</button>
+      <button class="genre-pill" onclick="show404()">&#10084; Romance</button>
+      <button class="genre-pill" onclick="show404()">&#127757; Documentary</button>
+      <button class="genre-pill" onclick="show404()">&#129528; Kids</button>
+    </div>
+  </div>
+
+  <!-- ── SERIES ── -->
+  <section class="content-section dark-section" id="section-series">
+    <div class="section-header">
+      <div class="sh-left">
+        <div class="sh-bar"></div>
+        <div>
+          <h2>Popular Series</h2>
+          <span class="sh-sub">— binge-worthy picks</span>
+        </div>
+      </div>
+      <a href="#" class="see-all" onclick="show404()">See All &rarr;</a>
+    </div>
+
+    <div class="cards-row">
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=600&q=80&fm=webp" alt="Dark Web"><div class="card-badge">S3</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Dark Web</strong><span class="card-genre">CRIME &middot; THRILLER</span><div class="card-meta"><span class="card-star">&#9733; 8.6</span><span class="card-lang">English</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80&fm=webp" alt="Aurora"><div class="card-badge card-badge-new">NEW</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Aurora</strong><span class="card-genre">SCI-FI &middot; DRAMA</span><div class="card-meta"><span class="card-star">&#9733; 8.2</span><span class="card-lang">English</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=600&q=80&fm=webp" alt="Blackout"><div class="card-badge">S1</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Blackout</strong><span class="card-genre">DRAMA &middot; MYSTERY</span><div class="card-meta"><span class="card-star">&#9733; 7.9</span><span class="card-lang">English</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=600&q=80&fm=webp" alt="Vortex"><div class="card-badge card-badge-4k">4K</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Vortex</strong><span class="card-genre">ACTION &middot; ADVENTURE</span><div class="card-meta"><span class="card-star">&#9733; 8.5</span><span class="card-lang">English</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=600&q=80&fm=webp" alt="Phantom"><div class="card-badge">S2</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Phantom</strong><span class="card-genre">MYSTERY &middot; CRIME</span><div class="card-meta"><span class="card-star">&#9733; 7.7</span><span class="card-lang">English</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&q=80&fm=webp" alt="Zero Hour"><div class="card-badge card-badge-new">NEW</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Zero Hour</strong><span class="card-genre">THRILLER &middot; ACTION</span><div class="card-meta"><span class="card-star">&#9733; 8.0</span><span class="card-lang">Tamil</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&q=80&fm=webp" alt="Echo Falls"><div class="card-badge">S2</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Echo Falls</strong><span class="card-genre">DRAMA &middot; ROMANCE</span><div class="card-meta"><span class="card-star">&#9733; 7.5</span><span class="card-lang">Tamil</span></div></div>
+      </div>
+      <div class="card" onclick="show404()">
+        <div class="card-img-wrap"><img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?w=600&q=80&fm=webp" alt="Deep Blue"><div class="card-badge card-badge-4k">4K</div><div class="card-hover-play"><i class="fa fa-play"></i></div></div>
+        <div class="card-body"><strong class="card-title">Deep Blue</strong><span class="card-genre">SCI-FI &middot; HORROR</span><div class="card-meta"><span class="card-star">&#9733; 8.3</span><span class="card-lang">English</span></div></div>
+      </div>
+    </div>
+
+    <!-- Originals Banner -->
+    <div class="originals-banner">
+      <div class="originals-text">
+        <span class="orig-tag">&#9889; STACKLY ORIGINALS</span>
+        <h3>Exclusively Made for You</h3>
+        <p>Watch award-winning original content you will not find anywhere else. New originals drop every Friday.</p>
+        <button class="btn-primary" onclick="show404()">Browse Originals</button>
+      </div>
+      <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=600&q=80&fm=webp" alt="Originals" class="orig-img">
+    </div>
+  </section>
+
+  <!-- ── LIVE TV ── -->
+  <section class="content-section" id="section-live">
+    <div class="section-header">
+      <div class="sh-left">
+        <div class="sh-bar"></div>
+        <div>
+          <h2>Live TV Channels</h2>
+          <span class="sh-sub">— streaming right now</span>
+        </div>
+      </div>
+      <a href="#" class="see-all" onclick="show404()">See All &rarr;</a>
+    </div>
+    <div class="live-grid">
+      <div class="live-card" onclick="show404()"><div class="live-icon">&#127925;</div><div class="live-name">Music 24</div><div class="live-meta">Non-stop hits</div><div class="live-status"><div class="live-dot"></div><span class="live-label">LIVE</span></div></div>
+      <div class="live-card" onclick="show404()"><div class="live-icon">&#9917;</div><div class="live-name">Sports Hub</div><div class="live-meta">Live matches daily</div><div class="live-status"><div class="live-dot"></div><span class="live-label">LIVE</span></div></div>
+      <div class="live-card" onclick="show404()"><div class="live-icon">&#128240;</div><div class="live-name">News Now</div><div class="live-meta">24/7 breaking news</div><div class="live-status"><div class="live-dot"></div><span class="live-label">LIVE</span></div></div>
+      <div class="live-card" onclick="show404()"><div class="live-icon">&#127917;</div><div class="live-name">Drama Plus</div><div class="live-meta">Premium drama</div><div class="live-status"><div class="live-dot"></div><span class="live-label">LIVE</span></div></div>
+      <div class="live-card" onclick="show404()"><div class="live-icon">&#127871;</div><div class="live-name">Movie Box</div><div class="live-meta">Classic &amp; new films</div><div class="live-status"><div class="live-dot"></div><span class="live-label">LIVE</span></div></div>
+      <div class="live-card" onclick="show404()"><div class="live-icon">&#127757;</div><div class="live-name">World TV</div><div class="live-meta">Global channels</div><div class="live-status"><div class="live-dot"></div><span class="live-label">LIVE</span></div></div>
+      <div class="live-card" onclick="show404()"><div class="live-icon">&#129528;</div><div class="live-name">Kids Zone</div><div class="live-meta">Safe &amp; fun content</div><div class="live-status"><div class="live-dot"></div><span class="live-label">LIVE</span></div></div>
+      <div class="live-card" onclick="show404()"><div class="live-icon">&#127908;</div><div class="live-name">Comedy Central</div><div class="live-meta">Stand-up &amp; shows</div><div class="live-status"><div class="live-dot"></div><span class="live-label">LIVE</span></div></div>
+    </div>
+  </section>
+
+  <!-- ── PRICING ── -->
+  <section class="content-section dark-section pricing-section" id="section-pricing">
+    <div class="section-center">
+      <h2>&#128142; Choose Your Plan</h2>
+      <p class="section-sub">Simple, transparent pricing. No hidden charges. Cancel anytime.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="plan-name">Basic</div>
+        <div class="plan-price">&#8377;99<span>/mo</span></div>
+        <div class="plan-desc">Perfect for solo viewers getting started.</div>
+        <ul class="plan-features">
+          <li><span class="chk">&#10003;</span> 1 Screen at a time</li>
+          <li><span class="chk">&#10003;</span> HD Video Quality</li>
+          <li><span class="chk">&#10003;</span> 5,000+ Titles</li>
+          <li><span class="chk">&#10003;</span> Mobile &amp; Tablet</li>
+          <li><span class="crs">&#10007;</span> Download Offline</li>
+          <li><span class="crs">&#10007;</span> 4K Streaming</li>
+        </ul>
+        <button class="btn-plan" onclick="showPage('signup',event)">Get Started</button>
+      </div>
+      <div class="pricing-card featured">
+        <div class="plan-badge">MOST POPULAR</div>
+        <div class="plan-name">Standard</div>
+        <div class="plan-price">&#8377;199<span>/mo</span></div>
+        <div class="plan-desc">Best value for couples and small families.</div>
+        <ul class="plan-features">
+          <li><span class="chk">&#10003;</span> 2 Screens at a time</li>
+          <li><span class="chk">&#10003;</span> Full HD Quality</li>
+          <li><span class="chk">&#10003;</span> 10,000+ Titles</li>
+          <li><span class="chk">&#10003;</span> All Devices</li>
+          <li><span class="chk">&#10003;</span> Download Offline</li>
+          <li><span class="crs">&#10007;</span> 4K Streaming</li>
+        </ul>
+        <button class="btn-plan glow-btn" onclick="showPage('signup',event)">Get Started</button>
+      </div>
+      <div class="pricing-card">
+        <div class="plan-name">Premium</div>
+        <div class="plan-price">&#8377;349<span>/mo</span></div>
+        <div class="plan-desc">The ultimate experience for the whole family.</div>
+        <ul class="plan-features">
+          <li><span class="chk">&#10003;</span> 4 Screens at a time</li>
+          <li><span class="chk">&#10003;</span> 4K Ultra HD + HDR</li>
+          <li><span class="chk">&#10003;</span> All Titles + Early Access</li>
+          <li><span class="chk">&#10003;</span> All Devices</li>
+          <li><span class="chk">&#10003;</span> Unlimited Downloads</li>
+          <li><span class="chk">&#10003;</span> Dolby Atmos Audio</li>
+        </ul>
+        <button class="btn-plan" onclick="showPage('signup',event)">Get Started</button>
+      </div>
+    </div>
+    <div class="faq-strip">
+      <div class="faq-item"><strong>Can I cancel anytime?</strong><span>Yes — cancel with a single click, no questions asked.</span></div>
+      <div class="faq-item"><strong>Is there a free trial?</strong><span>New users get 7 days completely free on any plan.</span></div>
+      <div class="faq-item"><strong>Which devices are supported?</strong><span>Smart TV, laptop, phone, tablet, and gaming consoles.</span></div>
+    </div>
+  </section>
+
+  <!-- DEVICES -->
+  <section class="content-section devices-section">
+    <div class="devices-inner">
+      <div class="devices-text">
+        <span class="eyebrow">&#128241; Multi-Device</span>
+        <h2>Watch on Any Device, Anywhere</h2>
+        <p>Stackly works seamlessly across your TV, laptop, tablet, and smartphone. One subscription covers all your screens.</p>
+        <ul class="device-list">
+          <li><span class="d-icon">&#128250;</span> Smart TV &amp; Android TV</li>
+          <li><span class="d-icon">&#128187;</span> Laptop &amp; Desktop</li>
+          <li><span class="d-icon">&#128241;</span> iOS &amp; Android Phones</li>
+          <li><span class="d-icon">&#127918;</span> Gaming Consoles</li>
+        </ul>
+        <button class="btn-primary glow-btn" onclick="show404()">Download the App</button>
+      </div>
+      <div class="devices-img-wrap">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&q=80&fm=webp" alt="Devices" class="devices-img">
+        <div class="device-float"><div class="df-icon">&#127916;</div><div><strong>Streaming Now</strong><small>on 3 devices</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="content-section dark-section">
+    <div class="section-center">
+      <h2>&#10084; What Our Subscribers Say</h2>
+      <p class="section-sub">Trusted by millions of viewers across India.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="testi-stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div><p>"Stackly has completely replaced my cable subscription. The 4K quality is absolutely stunning!"</p><div class="testi-author"><div class="testi-av">RK</div><div><strong>Ramesh K.</strong><small>Chennai</small></div></div></div>
+      <div class="testi-card"><div class="testi-stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div><p>"I love that I can download episodes and watch during my commute. App is smooth and never buffers."</p><div class="testi-author"><div class="testi-av">PM</div><div><strong>Priya M.</strong><small>Bangalore</small></div></div></div>
+      <div class="testi-card"><div class="testi-stars">&#11088;&#11088;&#11088;&#11088;&#11088;</div><p>"The live TV feature is a game changer. I watch cricket, news, and serials all in one place!"</p><div class="testi-author"><div class="testi-av">AV</div><div><strong>Arjun V.</strong><small>Salem</small></div></div></div>
+    </div>
+  </section>
+
+  <!-- WHY STACKLY -->
+  <section class="content-section why-section">
+    <div class="section-center">
+      <h2>Why Millions Choose Stackly</h2>
+      <p class="section-sub">More than a streaming service — your complete entertainment universe.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon-wrap">&#9889;</div><h3>Lightning Fast Streaming</h3><p>Adaptive streaming adjusts to your network speed, ensuring zero buffering on any connection.</p></div>
+      <div class="why-card"><div class="why-icon-wrap">&#128274;</div><h3>Secure &amp; Private</h3><p>Your data is fully encrypted and never shared with third parties. Watch with peace of mind.</p></div>
+      <div class="why-card"><div class="why-icon-wrap">&#128229;</div><h3>Watch Offline</h3><p>Download your favourite movies and episodes and enjoy them without internet — perfect for travel.</p></div>
+      <div class="why-card"><div class="why-icon-wrap">&#127919;</div><h3>Smart Recommendations</h3><p>Our AI-powered engine learns your taste and always finds the perfect content for your mood.</p></div>
+      <div class="why-card"><div class="why-icon-wrap">&#127760;</div><h3>20+ Languages</h3><p>Tamil, Hindi, Telugu, Malayalam, Kannada, English and many more regional and global languages.</p></div>
+      <div class="why-card"><div class="why-icon-wrap">&#127873;</div><h3>7-Day Free Trial</h3><p>Try Stackly completely free for 7 days. No credit card required. Cancel anytime.</p></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <h2>Ready to Start Streaming?</h2>
+      <p>Join over 5 million subscribers and experience entertainment like never before.</p>
+      <button class="btn-primary glow-btn large-btn" onclick="show404()">&#9658; Start Your Free Trial Today</button>
+      <small>No credit card required &bull; Cancel anytime &bull; 7 days free</small>
+    </div>
+  </section>
+
+</div><!-- /page-home -->
+
+<!-- 404 PAGE -->
+<div id="page-404" class="page">
+  <div class="error-page">
+    <div class="error-code">404</div>
+    <h2 class="error-title">Oops! Page Not Found</h2>
+    <p class="error-desc">The page you are looking for does not exist or has been moved.</p>
+    <div class="error-btns">
+      <button class="btn-outline err-back" onclick="goBack()">&larr; Go Back</button>
+      <button class="btn-primary glow-btn" onclick="goHome()">&#127968; Back to Home</button>
+    </div>
+  </div>
+</div>
+
+<!-- LOGIN PAGE -->
+<div id="page-login" class="page">
+  <div class="auth-page">
+    <div class="auth-bg-art"></div>
+    <div class="auth-box">
+      <a href="#" class="auth-logo" onclick="goHome()"><span class="logo-s">S</span><span class="logo-text">TACKLY</span></a>
+      <h2>Welcome Back</h2>
+      <p class="auth-sub">Sign in to continue your streaming journey</p>
+      <div class="role-tabs">
+        <button class="role-tab active" id="login-user-tab"  onclick="setLoginRole('user')">&#128100; User</button>
+        <button class="role-tab"        id="login-admin-tab" onclick="setLoginRole('admin')">&#128737; Admin</button>
+      </div>
+      <div class="input-group"><span class="input-icon"><i class="fa fa-envelope"></i></span><input type="email" class="auth-input" placeholder="Email address" id="login-email"></div>
+      <div class="input-group"><span class="input-icon"><i class="fa fa-lock"></i></span><input type="password" class="auth-input" placeholder="Password" id="login-pass"></div>
+      <button class="btn-auth glow-btn" onclick="doLogin()">Sign In &rarr;</button>
+      <p class="auth-switch">Do not have an account? <a href="#" onclick="showPage('signup',event)">Sign Up</a></p>
+      <a href="#" class="auth-forgot" onclick="show404()">Forgot your password?</a>
+    </div>
+  </div>
+</div>
+
+<!-- SIGNUP PAGE -->
+<div id="page-signup" class="page">
+  <div class="auth-page signup-full">
+    <div class="auth-bg-art"></div>
+    <div class="signup-layout">
+      <div class="signup-left">
+        <a href="#" class="auth-logo" onclick="goHome()"><span class="logo-s">S</span><span class="logo-text">TACKLY</span></a>
+        <h2>Start Your<br><span class="gradient-text">Free Trial</span> Today</h2>
+        <p>Join over 5 million subscribers and unlock unlimited entertainment on all your devices.</p>
+        <ul class="signup-perks">
+          <li><span class="perk-ok">&#10003;</span> 7 days completely free</li>
+          <li><span class="perk-ok">&#10003;</span> No credit card required</li>
+          <li><span class="perk-ok">&#10003;</span> 10,000+ movies &amp; series</li>
+          <li><span class="perk-ok">&#10003;</span> Stream in 4K Ultra HD</li>
+          <li><span class="perk-ok">&#10003;</span> Cancel anytime, no questions asked</li>
+        </ul>
+        <div class="signup-trust"><span class="trust-stars">&#11088;&#11088;&#11088;&#11088;&#11088;</span><span>Rated 4.9 by over 2 million subscribers</span></div>
+      </div>
+      <div class="auth-box signup-box">
+        <h3>Create Your Account</h3>
+        <p class="auth-sub">It only takes 30 seconds to get started</p>
+        <div class="role-tabs">
+          <button class="role-tab active" id="signup-user-tab"  onclick="setSignupRole('user')">&#128100; User</button>
+          <button class="role-tab"        id="signup-admin-tab" onclick="setSignupRole('admin')">&#128737; Admin</button>
+        </div>
+        <div class="input-group"><span class="input-icon"><i class="fa fa-user"></i></span><input type="text" class="auth-input" placeholder="Full name" id="signup-name"></div>
+        <div class="input-group"><span class="input-icon"><i class="fa fa-envelope"></i></span><input type="email" class="auth-input" placeholder="Email address" id="signup-email"></div>
+        <div class="input-group"><span class="input-icon"><i class="fa fa-phone"></i></span><input type="tel" class="auth-input" placeholder="Phone number (optional)" id="signup-phone"></div>
+        <div class="input-group"><span class="input-icon"><i class="fa fa-lock"></i></span><input type="password" class="auth-input" placeholder="Create a strong password" id="signup-pass"></div>
+        <div class="plan-picker">
+          <div class="plan-pick active" id="pick-basic"    onclick="selectPlan('basic')"><strong>Basic</strong><span>&#8377;99/mo</span></div>
+          <div class="plan-pick"        id="pick-standard" onclick="selectPlan('standard')"><strong>Standard</strong><span>&#8377;199/mo</span></div>
+          <div class="plan-pick"        id="pick-premium"  onclick="selectPlan('premium')"><strong>Premium</strong><span>&#8377;349/mo</span></div>
+        </div>
+        <button class="btn-auth glow-btn" onclick="doSignup()">Create Account &rarr;</button>
+        <p class="auth-switch">Already have an account? <a href="#" onclick="showPage('login',event)">Sign In</a></p>
+        <p class="auth-legal">By signing up you agree to our <a href="#" onclick="show404()">Terms</a> and <a href="#" onclick="show404()">Privacy Policy</a>.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- USER DASHBOARD -->
+<div id="page-user-dashboard" class="page">
+  <div class="dashboard">
+    <aside class="dash-sidebar">
+      <span class="dash-logo sidebar-logo"><span class="logo-s">S</span><span class="logo-text">TACKLY</span></span>
+      <nav class="sidebar-nav">
+        <a class="sidebar-link active" onclick="sidebarClick(this,'Home')"><i class="fa fa-home"></i><span>Home</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'My List')"><i class="fa fa-film"></i><span>My List</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'History')"><i class="fa fa-history"></i><span>History</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Downloads')"><i class="fa fa-download"></i><span>Downloads</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Favourites')"><i class="fa fa-star"></i><span>Favourites</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Settings')"><i class="fa fa-cog"></i><span>Settings</span></a>
+      </nav>
+      <button class="btn-logout sidebar-logout" onclick="doLogout()"><i class="fa fa-sign-out-alt"></i><span>Logout</span></button>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-topbar">
+        <div class="dash-search"><i class="fa fa-search"></i><input type="text" placeholder="Search movies, series, channels..." onclick="show404()"></div>
+        <div class="dash-user-info">
+          <div class="notif-bell" onclick="show404()"><i class="fa fa-bell"></i><span class="notif-dot"></span></div>
+          <span id="dash-username">User</span>
+          <div class="avatar">&#128100;</div>
+        </div>
+      </div>
+      <div class="dash-content">
+        <h2 class="dash-welcome">Good evening, <span id="dash-name">User</span>! &#128075;</h2>
+        <p class="dash-sub">Ready to watch something great tonight?</p>
+        <div class="user-stats-row">
+          <div class="user-stat-card"><div class="usc-icon">&#127916;</div><div><strong>47</strong><small>Watched</small></div></div>
+          <div class="user-stat-card"><div class="usc-icon">&#9201;</div><div><strong>124h</strong><small>Watch Time</small></div></div>
+          <div class="user-stat-card"><div class="usc-icon">&#10084;</div><div><strong>12</strong><small>Favourites</small></div></div>
+          <div class="user-stat-card"><div class="usc-icon">&#128229;</div><div><strong>5</strong><small>Downloads</small></div></div>
+        </div>
+
+        <div class="dash-section">
+          <div class="dash-sec-header"><h3>Continue Watching</h3><a class="dash-see-all" onclick="show404()">See All &rarr;</a></div>
+          <div class="dash-cards">
+            <div class="dash-card" onclick="show404()"><div class="dc-img-wrap"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&q=80&fm=webp" alt="Night Runner"><div class="dc-play"><i class="fa fa-play"></i></div></div><div class="dc-bar"><div class="dc-prog" style="width:65%"></div></div><div class="dc-meta"><p>Night Runner</p><small>65% watched</small></div></div>
+            <div class="dash-card" onclick="show404()"><div class="dc-img-wrap"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=400&q=80&fm=webp" alt="Dark Web"><div class="dc-play"><i class="fa fa-play"></i></div></div><div class="dc-bar"><div class="dc-prog" style="width:30%"></div></div><div class="dc-meta"><p>Dark Web S3</p><small>30% watched</small></div></div>
+            <div class="dash-card" onclick="show404()"><div class="dc-img-wrap"><img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=400&q=80&fm=webp" alt="Blackout"><div class="dc-play"><i class="fa fa-play"></i></div></div><div class="dc-bar"><div class="dc-prog" style="width:80%"></div></div><div class="dc-meta"><p>Blackout</p><small>80% watched</small></div></div>
+            <div class="dash-card" onclick="show404()"><div class="dc-img-wrap"><img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=400&q=80&fm=webp" alt="The Signal"><div class="dc-play"><i class="fa fa-play"></i></div></div><div class="dc-bar"><div class="dc-prog" style="width:15%"></div></div><div class="dc-meta"><p>The Signal</p><small>15% watched</small></div></div>
+          </div>
+        </div>
+
+        <div class="dash-section">
+          <div class="dash-sec-header"><h3>Recommended for You</h3><a class="dash-see-all" onclick="show404()">See All &rarr;</a></div>
+          <div class="dash-cards">
+            <div class="dash-card" onclick="show404()"><div class="dc-img-wrap"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400&q=80&fm=webp" alt="Crimson Sky"><div class="dc-play"><i class="fa fa-play"></i></div></div><div class="dc-meta"><p>Crimson Sky</p><small>Sci-Fi &bull; 2025</small></div></div>
+            <div class="dash-card" onclick="show404()"><div class="dc-img-wrap"><img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=400&q=80&fm=webp" alt="Vortex"><div class="dc-play"><i class="fa fa-play"></i></div></div><div class="dc-meta"><p>Vortex S4</p><small>Action &bull; 2025</small></div></div>
+            <div class="dash-card" onclick="show404()"><div class="dc-img-wrap"><img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?w=400&q=80&fm=webp" alt="Deep Blue"><div class="dc-play"><i class="fa fa-play"></i></div></div><div class="dc-meta"><p>Deep Blue</p><small>Thriller &bull; 2025</small></div></div>
+            <div class="dash-card" onclick="show404()"><div class="dc-img-wrap"><img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=400&q=80&fm=webp" alt="Lost Horizon"><div class="dc-play"><i class="fa fa-play"></i></div></div><div class="dc-meta"><p>Lost Horizon</p><small>Adventure &bull; 2024</small></div></div>
+          </div>
+        </div>
+
+        <div class="dash-bottom-row">
+          <div class="dash-plan-card">
+            <h3>Your Subscription</h3>
+            <div class="plan-info-box">
+              <div class="plan-badge-sm">STANDARD</div>
+              <div><strong>&#8377;199 / month</strong><br><small>Renews on June 18, 2026</small></div>
+              <button class="btn-outline-sm" onclick="show404()">Manage Plan</button>
+            </div>
+          </div>
+          <div class="dash-activity-card">
+            <h3>Recent Activity</h3>
+            <ul class="activity-list">
+              <li><span class="act-dot"></span> Watched <strong>Night Runner</strong> &mdash; 2h ago</li>
+              <li><span class="act-dot"></span> Added <strong>Vortex S4</strong> to My List &mdash; yesterday</li>
+              <li><span class="act-dot"></span> Downloaded <strong>Blackout Ep.5</strong> &mdash; 2 days ago</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div id="page-admin-dashboard" class="page">
+  <div class="dashboard admin-dash">
+    <aside class="dash-sidebar admin-sidebar">
+      <span class="dash-logo sidebar-logo"><span class="logo-s">S</span><span class="logo-text">TACKLY</span><small class="admin-badge">ADMIN</small></span>
+      <nav class="sidebar-nav">
+        <a class="sidebar-link active" onclick="sidebarClick(this,'Dashboard')"><i class="fa fa-tachometer-alt"></i><span>Dashboard</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Users')"><i class="fa fa-users"></i><span>Users</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Content')"><i class="fa fa-film"></i><span>Content</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Live Channels')"><i class="fa fa-tv"></i><span>Live Channels</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Analytics')"><i class="fa fa-chart-bar"></i><span>Analytics</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Revenue')"><i class="fa fa-dollar-sign"></i><span>Revenue</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Notifications')"><i class="fa fa-bell"></i><span>Notifications</span></a>
+        <a class="sidebar-link"        onclick="sidebarClick(this,'Settings')"><i class="fa fa-cog"></i><span>Settings</span></a>
+      </nav>
+      <button class="btn-logout sidebar-logout" onclick="doLogout()"><i class="fa fa-sign-out-alt"></i><span>Logout</span></button>
+    </aside>
+    <main class="dash-main">
+      <div class="dash-topbar admin-topbar">
+        <div><h2 class="admin-page-title">Admin Dashboard</h2><small style="color:var(--muted)">Monday, 23 March 2026</small></div>
+        <div class="dash-user-info">
+          <div class="notif-bell" onclick="show404()"><i class="fa fa-bell"></i><span class="notif-dot"></span></div>
+          <span>Administrator</span>
+          <div class="avatar admin-av">&#128737;</div>
+        </div>
+      </div>
+      <div class="dash-content">
+        <div class="admin-stats">
+          <div class="admin-stat-card anim-stat" style="--delay:0s"><div class="asc-icon">&#128101;</div><div><strong class="counter" data-target="12480">0</strong><small>Total Users</small><span class="stat-growth">&#9650; 8.2% this month</span></div></div>
+          <div class="admin-stat-card anim-stat" style="--delay:0.1s"><div class="asc-icon">&#127916;</div><div><strong class="counter" data-target="10340">0</strong><small>Total Titles</small><span class="stat-growth">&#9650; 124 added this week</span></div></div>
+          <div class="admin-stat-card anim-stat" style="--delay:0.2s"><div class="asc-icon">&#128176;</div><div><strong>&#8377;9.4L</strong><small>Revenue (MTD)</small><span class="stat-growth">&#9650; 12.5% vs last month</span></div></div>
+          <div class="admin-stat-card anim-stat" style="--delay:0.3s"><div class="asc-icon">&#128225;</div><div><strong class="counter" data-target="52">0</strong><small>Live Channels</small><span class="stat-growth">&#9650; 4 new this month</span></div></div>
+          <div class="admin-stat-card anim-stat" style="--delay:0.4s"><div class="asc-icon">&#9201;</div><div><strong>3.2M</strong><small>Watch Hours (MTD)</small><span class="stat-growth">&#9650; 18% vs last month</span></div></div>
+          <div class="admin-stat-card anim-stat" style="--delay:0.5s"><div class="asc-icon">&#11088;</div><div><strong>4.8</strong><small>Average Rating</small><span class="stat-growth stable">&#9679; Stable</span></div></div>
+        </div>
+        <div class="admin-charts-row">
+          <div class="admin-chart-card">
+            <h3>User Growth &mdash; Last 6 Months</h3>
+            <div class="bar-chart">
+              <div class="bar-group"><div class="bar" style="--h:55%"></div><span>Oct</span></div>
+              <div class="bar-group"><div class="bar" style="--h:62%"></div><span>Nov</span></div>
+              <div class="bar-group"><div class="bar" style="--h:70%"></div><span>Dec</span></div>
+              <div class="bar-group"><div class="bar" style="--h:78%"></div><span>Jan</span></div>
+              <div class="bar-group"><div class="bar" style="--h:88%"></div><span>Feb</span></div>
+              <div class="bar-group"><div class="bar accent-bar" style="--h:100%"></div><span>Mar</span></div>
+            </div>
+          </div>
+          <div class="admin-chart-card">
+            <h3>Plan Distribution</h3>
+            <div class="donut-wrap">
+              <svg viewBox="0 0 120 120" class="donut-svg">
+                <circle cx="60" cy="60" r="45" fill="none" stroke="var(--bg3)" stroke-width="22"/>
+                <circle cx="60" cy="60" r="45" fill="none" stroke="var(--accent)" stroke-width="22" stroke-dasharray="183 99" stroke-dashoffset="0" class="donut-seg" transform="rotate(-90 60 60)"/>
+                <circle cx="60" cy="60" r="45" fill="none" stroke="#f5c518" stroke-width="22" stroke-dasharray="62 220" stroke-dashoffset="-183" class="donut-seg" transform="rotate(-90 60 60)"/>
+                <circle cx="60" cy="60" r="45" fill="none" stroke="#22cc88" stroke-width="22" stroke-dasharray="37 245" stroke-dashoffset="-245" class="donut-seg" transform="rotate(-90 60 60)"/>
+              </svg>
+              <div class="donut-legend">
+                <span><em style="background:var(--accent)"></em> Standard &mdash; 65%</span>
+                <span><em style="background:#f5c518"></em> Basic &mdash; 22%</span>
+                <span><em style="background:#22cc88"></em> Premium &mdash; 13%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="admin-actions">
+          <h3>Quick Actions</h3>
+          <div class="admin-btns">
+            <button class="admin-action-btn" onclick="show404()"><i class="fa fa-plus"></i> Add Title</button>
+            <button class="admin-action-btn" onclick="show404()"><i class="fa fa-users"></i> Manage Users</button>
+            <button class="admin-action-btn" onclick="show404()"><i class="fa fa-chart-bar"></i> Analytics</button>
+            <button class="admin-action-btn" onclick="show404()"><i class="fa fa-tv"></i> Add Channel</button>
+            <button class="admin-action-btn" onclick="show404()"><i class="fa fa-bell"></i> Push Alert</button>
+            <button class="admin-action-btn" onclick="show404()"><i class="fa fa-cog"></i> Settings</button>
+          </div>
+        </div>
+        <div class="admin-table-card">
+          <h3>Recent Registrations</h3>
+          <table class="admin-table">
+            <thead><tr><th>Name</th><th>Email</th><th>Plan</th><th>Joined</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Arjun V.</td><td>arjun@example.com</td><td>Standard</td><td>Mar 18, 2026</td><td><span class="status active">Active</span></td></tr>
+              <tr><td>Priya M.</td><td>priya@example.com</td><td>Premium</td><td>Mar 17, 2026</td><td><span class="status active">Active</span></td></tr>
+              <tr><td>Ramesh K.</td><td>ramesh@example.com</td><td>Basic</td><td>Mar 16, 2026</td><td><span class="status active">Active</span></td></tr>
+              <tr><td>Suresh L.</td><td>suresh@example.com</td><td>Standard</td><td>Mar 15, 2026</td><td><span class="status pending">Pending</span></td></tr>
+              <tr><td>Lakshmi D.</td><td>lakshmi@example.com</td><td>Premium</td><td>Mar 14, 2026</td><td><span class="status active">Active</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+</div><!-- /app -->
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+    <a href="index.html" class="logo footer-logo">
+    <img src="ott-logo.webp" alt="Stackly Logo" class="footer-logo-img">
+</a>
+      <p class="footer-tagline">Your ultimate streaming destination for movies, series, and live TV.</p>
+      <p class="footer-addr"><i class="fa fa-map-marker-alt"></i> Chinna Thirupathi, Salem, Tamil Nadu, India</p>
+      <div class="social-icons">
+        <a href="#" class="social-icon" onclick="show404()" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon" onclick="show404()" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon" onclick="show404()" target="_blank" rel="noopener noreferrer" title="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" class="social-icon" onclick="show404()" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="#" class="social-icon" onclick="show404()" target="_blank" rel="noopener noreferrer" title="Telegram"><i class="fab fa-telegram-plane"></i></a>
+      </div>
+    </div>
+    <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="#">Home</a></li><li><a href="#">Movies</a></li><li><a href="#">Series</a></li><li><a href="#">Live TV</a></li><li><a href="#">Pricing</a></li></ul></div>
+    <div class="footer-links"><h4>Company</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Press</a></li><li><a href="#">Contact</a></li></ul></div>
+    <div class="footer-links"><h4>Support</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Use</a></li><li><a href="#">Cookie Policy</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2026 Stackly OTT Services. All rights reserved. | Chinna Thirupathi, Salem, Tamil Nadu, India.</p></div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
